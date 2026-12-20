@@ -1,0 +1,25 @@
+dataset,platform,method,network_fidelity,delay_ns,run,quantity,value,uncertainty,source_sheet,source_cell
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,S0,0.53125,0.0203,Real runs,A2
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,S1,0.65885,0.01617,Real runs,A3
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,S2,0.57682,0.01738,Real runs,A4
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,S3,0.59733,0.01716,Real runs,A5
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,S4,0.62012,0.0169,Real runs,A6
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,S5,0.60319,0.02031,Real runs,A7
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,S0,0.44275,0.02039,Real runs,E2
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,S1,0.62898,0.0161,Real runs,E3
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,S2,0.63861,0.01698,Real runs,E4
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,S3,0.59634,0.01692,Real runs,E5
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,S4,0.68321,0.01663,Real runs,E6
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,S5,0.5293,0.02021,Real runs,E7
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,"(0,1)",0.64404,0.00831,Real runs,A14
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,"(1,2)",0.68221,0.00747,Real runs,A15
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,"(2,3)",0.67025,0.00764,Real runs,A16
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,"(3,4)",0.66951,0.00764,Real runs,A17
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,"(4,5)",0.65234,0.00838,Real runs,A18
+D4_hw_iqm_emerald,hardware,ideal,1.0,,1,"(5,0)",0.64388,0.00883,Real runs,A19
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,"(0,1)",0.62251,0.00828,Real runs,E14
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,"(1,2)",0.67776,0.00745,Real runs,E15
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,"(2,3)",0.70054,0.00751,Real runs,E16
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,"(3,4)",0.68584,0.00756,Real runs,E17
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,"(4,5)",0.65893,0.00831,Real runs,E18
+D4_hw_iqm_emerald,hardware,qpd,0.996,,1,"(5,0)",0.59564,0.00883,Real runs,E19
