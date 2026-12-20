@@ -1,0 +1,17 @@
+circuit,state,theory_prob,simulated_prob
+Bell |Phi+>,00,0.500000,0.480000
+Bell |Phi+>,01,0.000000,0.000000
+Bell |Phi+>,10,0.000000,0.000000
+Bell |Phi+>,11,0.500000,0.520000
+Bell |Psi->,00,0.000000,0.000000
+Bell |Psi->,01,0.500000,0.506000
+Bell |Psi->,10,0.500000,0.494000
+Bell |Psi->,11,0.000000,0.000000
+Deutsch constant,00,0.500000,0.510000
+Deutsch constant,01,0.500000,0.490000
+Deutsch constant,10,0.000000,0.000000
+Deutsch constant,11,0.000000,0.000000
+Deutsch balanced,00,0.000000,0.000000
+Deutsch balanced,01,0.000000,0.000000
+Deutsch balanced,10,0.500000,0.488000
+Deutsch balanced,11,0.500000,0.512000
